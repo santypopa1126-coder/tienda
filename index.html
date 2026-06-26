@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Control de Inventario</title>
+
+
+<link rel="stylesheet" href="./css/style.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<div>
+
+<h1>📦 Control de Inventario</h1>
+
+<p>Gestión de productos y ventas</p>
+
+</div>
+
+
+</header>
+
+
+
+
+
+<div class="contenedor">
+
+
+
+
+
+<div class="formulario">
+
+
+
+<h2>Nuevo producto</h2>
+
+
+
+<input id="codigo" placeholder="Código">
+
+
+<input id="nombre" placeholder="Nombre del producto">
+
+
+
+<input id="precio"
+type="number"
+placeholder="Precio">
+
+
+
+<input id="cantidad"
+type="number"
+placeholder="Cantidad">
+
+
+
+
+
+<button onclick="agregar()">
+
+Agregar producto
+
+</button>
+
+
+
+
+
+<hr>
+
+
+
+
+
+<button class="verde"
+onclick="nuevoDia()">
+
+📅 Nuevo día
+
+</button>
+
+
+
+
+
+<button class="amarillo"
+onclick="reiniciarDia()">
+
+🔄 Reiniciar día
+
+</button>
+
+
+
+
+
+<button class="rojo"
+onclick="reiniciarTodo()">
+
+🗑️ Reiniciar sistema
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="contenido">
+
+
+
+
+
+<h2>Productos</h2>
+
+
+
+
+<input 
+id="buscar"
+placeholder="🔍 Buscar producto..."
+onkeyup="buscarProducto()">
+
+
+
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Código</th>
+
+<th>Producto</th>
+
+<th>Precio</th>
+
+<th>Stock</th>
+
+<th>Acción</th>
+
+
+</tr>
+
+</thead>
+
+
+
+
+<tbody id="tabla"></tbody>
+
+
+
+</table>
+
+
+
+
+
+
+
+
+
+<h2>
+
+💰 Total vendido:
+
+$<span id="total">0</span>
+
+
+</h2>
+
+
+
+
+
+
+
+<h2>🧾 Ventas del día</h2>
+
+
+
+<div id="ventas"></div>
+
+
+
+
+
+
+
+
+<h2>📚 Historial de días</h2>
+
+
+
+<div id="historial"></div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+<script src="./js/script.js"></script>
+
+
+
+</body>
+
+</html>
